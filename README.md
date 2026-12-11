@@ -16,6 +16,10 @@ participation.
 states and union territories, each split into rural and urban areas: unemployment rate,
 number of employed people, and labour participation rate.
 
+Source: the Kaggle dataset linked in the task,
+https://www.kaggle.com/datasets/gokulrajkmv/unemployment-in-india (file 1,
+`Unemployment in India.csv`).
+
 The raw file has 768 rows; 28 of them are completely blank and are dropped, leaving 740
 region-month rows.
 
